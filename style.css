@@ -298,7 +298,6 @@ h1 {
   }
 
   .profile-visual {
-    grid-row: 1;
     max-width: 300px;
     margin-inline: auto;
   }
